@@ -6,22 +6,18 @@ export default function Career() {
       <p className={styles.eyebrow}>Career</p>
       <h1>Where I'm headed</h1>
       <p className={styles.lede}>
+        I'm excited to keep building useful software and growing as a computer
+        scientist.
       </p>
 
       <div className={styles.timeline}>
         <div className={styles.entry}>
-          <h3>Web Developer Intern, Cooledtured</h3>
-          <p className={styles.meta}>Hopefully, soon</p>
+          <h3>Recently graduated</h3>
+          <p className={styles.meta}>University of North Florida · December 2026</p>
           <p>
-            Hopefully ;)
-          </p>
-        </div>
-        <div className={styles.entry}>
-          <h3>Right now</h3>
-          <p className={styles.meta}>University of North Florida</p>
-          <p>
-            Finishing my degree, contributing to a team project, and building
-            small things like this one to keep learning by doing.
+            I graduated cum laude with a B.S. in Computer Science. Through
+            undergraduate research and team projects, I built experience in
+            computer vision, full-stack development, and Android apps.
           </p>
         </div>
       </div>

@@ -11,18 +11,18 @@ export default function Education() {
 
       <div className={styles.content}>
         <p className={styles.eyebrow}>Education</p>
-        <h1>Studying Computer Science</h1>
+        <h1>B.S. in Computer Science, Cum Laude</h1>
         <p className={styles.lede}>
-          I'm currently pursuing my degree at the University of North Florida,
-          where I've focused on software development, data structures, and
-          building real, working systems rather than just theory.
+          I graduated from the University of North Florida in December 2026.
+          My studies focused on computer science, software development, and
+          building real, working systems.
         </p>
 
         <div className={styles.detail}>
           <h3>University of North Florida</h3>
           <p className={styles.meta}>
             B.S. in Computer Science · College of Computing, Engineering and
-            Construction · Fall 2026 · GPA 3.64
+            Construction · December 2026 · GPA 3.64 · Cum Laude
           </p>
           <p>
             Coursework has covered software engineering, databases, and web
